@@ -80,13 +80,12 @@ a user may store outputs in a chosen memory location and then print them using
 the PRINTM instruction. After the program is complete, the user may stop the
 simulation to end execution.
 
-## Presentation and Project Website
+## Presentation
 
 [Video presentation](https://youtu.be/IbTwGopyiGQ?si=61_gHIYi0cginJTk) of our computer architecture
 
 [Kennesaw State University Digital Commons Link](https://digitalcommons.kennesaw.edu/cday/Spring_2025/Undergraduate_Research/8/)
 
-Our project website: https://kowi.cc
 
 
 
